@@ -1,0 +1,10 @@
+Jenkins after install:
+	Jenkins devrait être accessible depuis :
+
+    		http://192.168.10.180:8080
+
+	Mot de passe initial Jenkins :
+
+    		sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+				=
+		8b5a371a1289450fa2b7e8a7cf504446
